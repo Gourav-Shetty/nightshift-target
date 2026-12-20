@@ -1,0 +1,17 @@
+{
+  "name": "nightshift-target",
+  "version": "1.0.0",
+  "description": "Library fines service - the playground repo the night crew fixes",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "start": "tsx src/server.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
