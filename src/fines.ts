@@ -15,7 +15,7 @@ export function applyWaiver(fine: number, waiver: boolean): number {
 
 // kept "in case the waiver rules differ later"
 export function applyWaiverLegacy(fine: number, waiver: boolean): number {
-  if (waiver == true) {
+  if (waiver === true) {
     return 0;
   } else {
     return fine;
