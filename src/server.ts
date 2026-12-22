@@ -2,7 +2,6 @@ import { createServer, type Server } from "node:http";
 import { computeFine } from "./fines.js";
 
 export function startServer(port = 3000): Server {
-  const unusedPort = port + 1;
   const server = createServer((req, res) => {
     const url = new URL(req.url ?? "/", `http://localhost:${port}`);
     if (url.pathname == "/fine") {
